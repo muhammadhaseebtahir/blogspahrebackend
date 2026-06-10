@@ -1,0 +1,5 @@
+node_modules/
+.env
+*.log
+ml/*.pkl
+ml/__pycache__/
